@@ -827,110 +827,11 @@ em.destaque{font-style:normal;color:var(--amarelo)}
           WhatsApp (11) 4680-6247
         </a>
         <span>Seg a sáb, 8h às 20h</span>
-        <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b2d1dddcc6d3c6ddf2d79fd1dddcc6d3d4d3d1dbde9cd1dddf9cd0c0">[email&#160;protected]</a></span>
+        <span>contato@e-contafacil.com.br</span>
         <span style="margin-top:.6rem"><a href="https://www.vector-unitech.com/" target="_blank" rel="noopener" style="color:var(--amarelo)">Site da Vector →</a></span>
       </div>
     </div>
     <div class="rodape__base">
       <div class="rodape__legal">
         <p><strong>Aviso legal:</strong> a E-Conta Fácil é um prestador de serviços contábeis privado e independente e não possui vínculo com nenhum órgão governamental. Condições, valores e coberturas são confirmados no atendimento.</p>
-        <p><strong>Marcas:</strong> Vector e Bunge pertencem aos seus respectivos titulares e são citadas apenas para identificar a parceria de atendimento.</p>
-      </div>
-      <p class="rodape__copy">© 2026 E-Conta Fácil · Todos os direitos reservados.</p>
-    </div>
-  </div>
-</footer>
-
-<div class="zap">
-  <span class="zap__balao">Fale com a gente</span>
-  <a class="zap__btn" href="https://wa.me/551146806247?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20programa%20Parceiros%20Vector." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.7 3.1 1.3 3.1.9 3.7.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
-  </a>
-</div>
-
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-(function(){
-  var topo=document.getElementById('topo');
-  function marcar(){topo.classList.toggle('solido',window.scrollY>40)}
-  marcar();window.addEventListener('scroll',marcar,{passive:true});
-
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}});
-    },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
-    document.querySelectorAll('.rev').forEach(function(el,i){
-      el.style.transitionDelay=(Math.min(i%4,3)*50)+'ms';io.observe(el);
-    });
-  } else {
-    document.querySelectorAll('.rev').forEach(function(el){el.classList.add('on')});
-  }
-
-  var itens=document.querySelectorAll('.faq details');
-  itens.forEach(function(d){
-    d.addEventListener('toggle',function(){
-      if(d.open){itens.forEach(function(o){if(o!==d)o.open=false})}
-    });
-  });
-
-  // QUIZ: pergunta 1 (notas), pergunta 2 (saúde), resultado
-  var quiz=document.getElementById('quiz');
-  if(!quiz) return;
-  var etapa=quiz.querySelector('.quiz__etapa'),
-      pergunta=quiz.querySelector('[data-q]'),
-      ops=quiz.querySelector('[data-ops]'),
-      barras=quiz.querySelectorAll('.quiz__passos i'),
-      alvoPlano=quiz.querySelector('[data-plano]'),
-      alvoDet=quiz.querySelector('[data-detalhe]'),
-      alvoZap=quiz.querySelector('[data-zap]');
-  var cte=10, saude=false;
-  var PLANOS={
-    basico:{nome:'Básico',preco:'R$ 189,90/mês',cte:10,msg:'o plano Básico'},
-    cami:{nome:'Caminhoneiro',preco:'R$ 220,00/mês',cte:50,msg:'o plano Caminhoneiro'},
-    protect:{nome:'Protect',preco:'R$ 349,90/mês',cte:100,msg:'o plano Protect'}
-  };
-  var ZAP='https://wa.me/551146806247?text=';
-
-  function pinta(n){barras.forEach(function(b,i){b.classList.toggle('on',i<n)})}
-
-  function pergunta2(){
-    pinta(2);
-    pergunta.textContent='Você quer saúde, academia e apoio para a família no pacote?';
-    ops.innerHTML='<button class="quiz__op" data-saude="1">Sim, quero</button><button class="quiz__op" data-saude="0">Não preciso</button>';
-  }
-
-  function resultado(){
-    pinta(3);
-    var plano;
-    if(cte>100||saude) plano = cte>100 ? PLANOS.protect : PLANOS.protect;
-    else if(cte<=10) plano = PLANOS.basico;
-    else plano = PLANOS.cami;
-    if(cte>100){
-      alvoPlano.textContent='Protect';
-      alvoDet.textContent='R$ 349,90/mês · até 100 notas de frete. Acima disso, some o Doc Fácil por R$ 39,90.';
-      alvoZap.href=ZAP+encodeURIComponent('Olá! Sou parceiro Vector e fiz o teste do site: quero o plano Protect.');
-    } else if(saude){
-      alvoPlano.textContent='Protect';
-      alvoDet.textContent='R$ 349,90/mês · até 100 notas de frete + saúde, academia e apoio à família.';
-      alvoZap.href=ZAP+encodeURIComponent('Olá! Sou parceiro Vector e fiz o teste do site: quero o plano Protect.');
-    } else {
-      alvoPlano.textContent=plano.nome;
-      alvoDet.textContent=plano.preco+' · até '+plano.cte+' notas de frete por mês.';
-      alvoZap.href=ZAP+encodeURIComponent('Olá! Sou parceiro Vector e fiz o teste do site: quero '+plano.msg+'.');
-    }
-    quiz.classList.add('respondido');
-  }
-
-  quiz.addEventListener('click',function(ev){
-    var b=ev.target.closest('button'); if(!b) return;
-    if(b.hasAttribute('data-cte')){ cte=parseInt(b.getAttribute('data-cte'),10); pergunta2(); return; }
-    if(b.hasAttribute('data-saude')){ saude=b.getAttribute('data-saude')==='1'; resultado(); return; }
-    if(b.hasAttribute('data-refazer')){
-      cte=10;saude=false;quiz.classList.remove('respondido');pinta(1);
-      pergunta.textContent='Quantas notas de frete você emite por mês?';
-      ops.innerHTML='<button class="quiz__op" data-cte="10">Até 10</button><button class="quiz__op" data-cte="50">Até 50</button><button class="quiz__op" data-cte="100">Até 100</button><button class="quiz__op" data-cte="999">Mais de 100</button>';
-    }
-  });
-})();
-</script>
-</body>
-</html>
+        <p><strong>Marcas:</strong> Vector e Bunge pertencem aos seus respectivos titulares e são ci
